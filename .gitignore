@@ -1,0 +1,54 @@
+# ============================================================================
+# .gitignore — cpp-memory-pool
+# ============================================================================
+
+# ---- 构建输出目录 ----
+build/
+out/
+dist/
+Debug/
+Release/
+x64/
+x86/
+
+# ---- CMake 生成文件 ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# ---- Visual Studio ----
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.user
+*.suo
+
+# ---- VS Code ----
+.vscode/
+
+# ---- JetBrains IDE ----
+.idea/
+*.iml
+
+# ---- 编译产物 ----
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+
+# ---- 操作系统杂项文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
